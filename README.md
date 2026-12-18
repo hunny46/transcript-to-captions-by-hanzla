@@ -1,4 +1,4 @@
-# Transcript To Captions
+# Transcript To Captions by Hanzla
 
 Turn speech recognition output into timed transcript and captions with a review queue.
 
